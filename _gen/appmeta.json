@@ -1,0 +1,38 @@
+{
+ "IEP Binder": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/4e/71/3d4e71fa-992a-49cc-8e0d-4155f23c9857/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "genre": "Education",
+  "mb": 1,
+  "ver": "1.2.0"
+ },
+ "Spare Sense": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/36/85/073685f4-250b-48da-2f5e-248980eb6132/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "genre": "Sports",
+  "mb": 1,
+  "ver": "1.1.0"
+ },
+ "GAMELIN": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/4f/15/334f15f0-973e-b442-195a-7b8ea35e66af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "genre": "Sports",
+  "mb": 1,
+  "ver": "1.2"
+ },
+ "VIN It": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/2a/bc/922abc9b-29e2-e2ae-935f-2d7fc02ef0ba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "genre": "Utilities",
+  "mb": 1,
+  "ver": "1.1.0"
+ },
+ "HIN It": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/4f/17/684f1762-8ead-9c8c-7654-f1b6b11801f9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "genre": "Utilities",
+  "mb": 0,
+  "ver": "1.0"
+ },
+ "Drillfolio": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/fc/52/72fc520c-4e93-e046-e8c7-06944450a1d1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "genre": "Sports",
+  "mb": 1,
+  "ver": "1.0"
+ }
+}
