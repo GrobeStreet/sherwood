@@ -18,6 +18,13 @@
 <meta name="twitter:image" content="https://sherwoodfree.com/assets/og.png">
 <link rel="stylesheet" href="assets/sherwood.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='14' cy='18' r='11' fill='none' stroke='%232f7047' stroke-width='2.4'/%3E%3Cpath d='M14 18 L29 3' stroke='%23c68a2c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>.sh-copy{max-width:72ch}
+#result:empty{display:none}
+.section-tight:has(#result:empty){padding-top:0;padding-bottom:0}
+
+.sh-copy h2{margin:42px 0 10px}
+.sh-copy h3{margin:28px 0 6px;font-size:1.06rem}
+.sh-copy p{line-height:1.78;margin:0 0 14px}</style>
 </head>
 <body>
 <header class="site-head"><div class="wrap">
@@ -48,6 +55,33 @@
     <div id="result"></div>
   </div>
 </section>
+
+<section class="section-tight"><div class="wrap sh-copy">
+<h2>What a free VIN check actually tells you</h2>
+<p>A VIN is seventeen characters, and it is not random. The first three identify the manufacturer and where the vehicle was built. Characters four through eight describe the model, body, engine and restraint system. The ninth is a check digit — a piece of arithmetic over the other sixteen that catches most typos and a fair share of altered plates. The tenth encodes the model year, the eleventh the assembly plant, and the last six are that specific vehicle's serial number.</p>
+<p>Because of that structure, a decoder can tell you a great deal about one exact car without anyone paying a reporting company. The check above reads the free public NHTSA databases and returns what they hold for your VIN.</p>
+
+<h3>What you get here, free</h3>
+<p><strong>The full build sheet.</strong> Over a hundred decoded fields: engine configuration and displacement, turbocharging, electrification, transmission speeds, drive type, curb weight, wheelbase, body class, plant country and state, and the manufacturer's base price.</p>
+<p><strong>Safety equipment on that specific VIN.</strong> Airbag locations front, side, curtain and knee; anti-lock brakes, electronic stability control, traction control and tyre-pressure monitoring; backup camera, forward-collision warning, automatic emergency braking including pedestrian and rear, lane departure warning and keeping, blind-spot monitoring, rear cross-traffic alert, adaptive cruise, park assist, keyless ignition and event data recorder. Newer vehicles come back nearly complete; older ones are sparse, because the data simply was not collected then.</p>
+<p><strong>Recalls.</strong> Open safety recalls for the model, with the urgency flags NHTSA attaches — the "park outside" and "do not drive" warnings that matter the same day you read them. The API returns recalls at the model level, so they are labelled that way. For a recall list tied to your exact VIN, use the NHTSA VIN lookup the result links to.</p>
+<p><strong>Crash-test ratings and owner complaints.</strong> NCAP star ratings where the model was tested, and the volume and pattern of complaints owners have filed — a useful early signal for a problem a seller will not mention.</p>
+
+<h3>What a free check cannot show, and who sells it</h3>
+<p>This is the part most "free VIN check" sites are dishonest about. There is no free source for a vehicle's history. Specifically:</p>
+<p><strong>Title brands, odometer records and total-loss history</strong> live in NMVTIS, the federal title system. There is no free public API; access runs tens of thousands of dollars to set up and thousands a month, which is why every consumer-facing service charges.</p>
+<p><strong>Accident and damage history and service records</strong> come from Carfax and AutoCheck, who license them from insurers, body shops and dealers. At the time of writing a single Carfax report is $49.99, or $119.99 for four. AutoCheck is $29.99 for one, $59.99 for five.</p>
+<p>We do not sell those, we do not take a commission for sending you to someone who does, and we are not going to pretend the free data covers them. If you are buying a used car with a real question mark over it, a paid report is worth the money. If you want to know what the car is, whether it is recalled, and how it scored in a crash, you already have that above for nothing.</p>
+
+<h3>The free official sources</h3>
+<p>Every source behind this tool is a public US government database: the NHTSA vPIC decoder, the NHTSA recalls and complaints APIs, and the NCAP crash-test programme. The theft check links out to the NICB's free VINCheck. All of them are free to you directly, and the links are in the result. This tool is not affiliated with NHTSA, the NICB, Carfax or AutoCheck.</p>
+
+<h3>Common questions</h3>
+<p><strong>Where do I find the VIN?</strong> Through the windscreen on the driver's side at the base of the glass, on the sticker in the driver's door jamb, and on the registration and insurance documents.</p>
+<p><strong>Is this really free, with no account?</strong> Yes. No sign-up, no email, no card, no limit. The lookup runs in your browser and your VIN is never sent to us — our own analytics strips it before anything is recorded.</p>
+<p><strong>Why does my older car return so little?</strong> The manufacturer reported less to NHTSA. Build-sheet coverage gets markedly better on vehicles from roughly 2010 onward.</p>
+<p><strong>Can I check a motorcycle or a truck?</strong> Yes. Anything with a 17-character VIN in the NHTSA database decodes, including light trucks, motorcycles and trailers.</p>
+</div></section>
 
 <footer class="foot"><div class="wrap">
   <div class="cols">
