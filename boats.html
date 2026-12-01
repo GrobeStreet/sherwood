@@ -18,6 +18,13 @@
 <meta name="twitter:image" content="https://sherwoodfree.com/assets/og.png">
 <link rel="stylesheet" href="assets/sherwood.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='14' cy='18' r='11' fill='none' stroke='%232f7047' stroke-width='2.4'/%3E%3Cpath d='M14 18 L29 3' stroke='%23c68a2c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>.sh-copy{max-width:72ch}
+#result:empty{display:none}
+.section-tight:has(#result:empty){padding-top:0;padding-bottom:0}
+
+.sh-copy h2{margin:42px 0 10px}
+.sh-copy h3{margin:28px 0 6px;font-size:1.06rem}
+.sh-copy p{line-height:1.78;margin:0 0 14px}</style>
 </head>
 <body>
 <header class="site-head"><div class="wrap">
@@ -48,6 +55,34 @@
     <div id="result"></div>
   </div>
 </section>
+
+<section class="section-tight"><div class="wrap sh-copy">
+<h2>How to read a boat hull number</h2>
+<p>A Hull Identification Number is twelve characters, moulded or stamped into the starboard side of the transom near the top, and required on every boat built or imported into the United States since 1972. It is the boat's VIN, and like a VIN it is structured rather than random.</p>
+<p>The first three characters are the Manufacturer Identification Code, assigned by the Coast Guard to the builder. The next five are the hull serial number. Under the format in use since August 1984, the following two give the month and year the hull was built — the month as a letter, A for January through L for December — and the last two give the model year. Boats built before that date use earlier formats, which the decoder above recognises and flags, because reading an old HIN with new rules produces a confidently wrong date.</p>
+
+<h3>What the check above does</h3>
+<p><strong>Decodes the hull.</strong> Builder code, serial, build month and year, model year, and which format era the number belongs to.</p>
+<p><strong>Validates it.</strong> Length, illegal characters — I, O and Q never appear in a serial because they read as 1 and 0 — a non-letter manufacturer code, and a build date that contradicts the model year. A HIN that fails these checks is usually a typo. Occasionally it is a boat whose number has been altered, which is worth knowing before money changes hands.</p>
+<p>All of it runs on your device. Nothing is sent anywhere.</p>
+
+<h3>The honest part: there is no free boat history report</h3>
+<p>There is no NMVTIS for boats and no Carfax for boats. No free national database of ownership, accidents, titles or theft for recreational vessels exists, and neither does a cheap one. Sites selling "boat history reports" at $59.99, or $29.99, are assembling public records you can reach yourself, plus whatever commercial data they have licensed.</p>
+<p>So this page will not claim to show you a boat's history, because it cannot. What it does is decode the hull honestly and then point you at the official sources, free, in the order a buyer should actually use them.</p>
+
+<h3>Where to check, free</h3>
+<p><strong>The USCG Manufacturer Identification Code registry</strong> is the authoritative answer to who built a hull. Our built-in table only carries codes verified against it, and the result links you to the registry for everything else — we would rather send you to the source than guess at a builder.</p>
+<p><strong>PSIX, the Coast Guard's vessel information system</strong>, covers documented vessels: ownership, dimensions and documentation status for boats large enough to be federally documented.</p>
+<p><strong>Coast Guard and CPSC recall databases</strong> list safety recalls and defect notices for boats and marine equipment.</p>
+<p><strong>Your state boating agency</strong> handles registration, titling and liens, which is where an undisclosed loan against a boat shows up. Registration is state-level, so this is the step people skip and regret.</p>
+<p>A lien search with the state and a HIN that matches the paperwork catches most of what goes wrong in a private sale. This tool is not affiliated with the US Coast Guard, the NICB, or any report seller.</p>
+
+<h3>Common questions</h3>
+<p><strong>Where is the HIN on the boat?</strong> Upper starboard corner of the transom. Many builders also stamp a duplicate in a hidden interior location. If the two disagree, stop and ask why.</p>
+<p><strong>My HIN is not twelve characters.</strong> It is probably a pre-1984 hull. The decoder detects the older formats and tells you which one, rather than forcing it through the modern rules.</p>
+<p><strong>Can I find out whether a boat is stolen?</strong> Not from here. The NICB runs a free VINCheck that accepts hull numbers, and your state agency and local police can check theft reports. The result links you there.</p>
+<p><strong>Is this free?</strong> Entirely. No account, no email, no limit, nothing collected. The decode happens in your browser.</p>
+</div></section>
 
 <footer class="foot"><div class="wrap">
   <div class="cols">

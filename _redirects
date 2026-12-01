@@ -1,0 +1,8 @@
+# Netlify serves pretty URLs, so /about and /about.html both resolved and both
+# got indexed as separate pages. Force one canonical form, matching the
+# canonical tags and sitemap, which both use .html.
+/about            /about.html             301!
+/vehicles         /vehicles.html          301!
+/boats            /boats.html             301!
+/sim-diego        /sim-diego.html         301!
+/propertytax-free /propertytax-free.html  301!
