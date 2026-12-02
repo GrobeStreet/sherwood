@@ -2,7 +2,7 @@ APPS = [
 {
  "slug":"estimate-workshop","appid":"6841271569","short":"Estimate Workshop",
  "appname":"Estimate Workshop: Job Quotes",
- "category":"BusinessApplication","live":True,"icon":None,
+ "category":"BusinessApplication","live":True,
  "title":"Estimate Workshop — free job quotes for trades, works offline | Sherwood",
  "ogtitle":"Estimate Workshop: Job Quotes",
  "desc":"A free iPhone estimating app for trades. Build a line-item job quote on the job site itself, with no signal, no account and no monthly fee.",
