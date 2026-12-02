@@ -34,5 +34,10 @@
   "genre": "Sports",
   "mb": 1,
   "ver": "1.0"
+ },
+ "Estimate Workshop": {
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/c8/e9/20c8e93a-9dca-2c30-6d36-4aedf7f2d6e3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "genre": "Business",
+  "ver": "1.0"
  }
 }
