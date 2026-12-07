@@ -39,14 +39,14 @@
 
 <section class="hero tool">
   <div class="wrap">
-    <span class="kicker">runs in your browser, nothing sent</span>
+    <span class="kicker">decodes in your browser, hull number never sent</span>
     <h1>Free boat HIN check</h1>
     <p class="sub">A hull number is a boat's VIN. Type it in for the builder, the build date, the model year, and whether it's even valid — then jump to the free USCG records paid "boat history" sites resell for $30–$60.</p>
     <form id="hinform" class="lookup">
       <input id="hin" placeholder="SERP3750D797" autocomplete="off" spellcheck="false" autocapitalize="characters" maxlength="14" aria-label="HIN">
       <button id="go" class="btn" type="submit">Decode</button>
     </form>
-    <small>12 characters. Runs entirely in your browser — nothing is sent anywhere.</small>
+    <small>12 characters. Decoded in your browser — the hull number is never sent anywhere.</small>
   </div>
 </section>
 
@@ -64,10 +64,11 @@
 <h3>What the check above does</h3>
 <p><strong>Decodes the hull.</strong> Builder code, serial, build month and year, model year, and which format era the number belongs to.</p>
 <p><strong>Validates it.</strong> Length, illegal characters — I, O and Q never appear in a serial because they read as 1 and 0 — a non-letter manufacturer code, and a build date that contradicts the model year. A HIN that fails these checks is usually a typo. Occasionally it is a boat whose number has been altered, which is worth knowing before money changes hands.</p>
-<p>All of it runs on your device. Nothing is sent anywhere.</p>
+<p>The decode runs on your device and the hull number is never sent anywhere. To be exact rather than absolute: Sherwood counts page views on its own server, and that request carries the page address and, if you arrived from another site, that site’s name — never the hull number, which sits in the part of the address the count deliberately leaves out. No cookies, no identifiers, no third party.</p>
 
 <h3>The honest part: there is no free boat history report</h3>
 <p>There is no NMVTIS for boats and no Carfax for boats. No free national database of ownership, accidents, titles or theft for recreational vessels exists, and neither does a cheap one. Sites selling "boat history reports" at $59.99, or $29.99, are assembling public records you can reach yourself, plus whatever commercial data they have licensed.</p>
+<p>If you are weighing one of those paid reports against what you can check for nothing &mdash; on a boat or on a car &mdash; we worked the arithmetic through on <a href="is-carfax-worth-it.html">whether a Carfax report is worth it</a>, including the list prices and the five things the federal title system tracks.</p>
 <p>So this page will not claim to show you a boat's history, because it cannot. What it does is decode the hull honestly and then point you at the official sources, free, in the order a buyer should actually use them.</p>
 
 <h3>Where to check, free</h3>
@@ -81,7 +82,7 @@
 <p><strong>Where is the HIN on the boat?</strong> Upper starboard corner of the transom. Many builders also stamp a duplicate in a hidden interior location. If the two disagree, stop and ask why.</p>
 <p><strong>My HIN is not twelve characters.</strong> It is probably a pre-1984 hull. The decoder detects the older formats and tells you which one, rather than forcing it through the modern rules.</p>
 <p><strong>Can I find out whether a boat is stolen?</strong> Not from here. The NICB runs a free VINCheck that accepts hull numbers, and your state agency and local police can check theft reports. The result links you there.</p>
-<p><strong>Is this free?</strong> Entirely. No account, no email, no limit, nothing collected. The decode happens in your browser.</p>
+<p><strong>Is this free?</strong> Entirely. No account, no email, no limit. The decode happens in your browser and the hull number is never sent anywhere.</p>
 </div></section>
 
 <footer class="foot"><div class="wrap">
