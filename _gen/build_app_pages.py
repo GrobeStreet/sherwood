@@ -57,7 +57,7 @@ HEAD = """<!doctype html>
 {cta}
 {body}
 {more}
-<p style="margin-top:30px;color:var(--ink-soft)">One of the free things on <a href="index.html">Sherwood</a> — a pile of apps and tools that cost nothing and ask for nothing.</p>
+<p style="margin-top:30px;color:var(--ink-soft)">One of the free things on <a href="index.html">Sherwood</a> — free tools and free-to-try apps, with no accounts and no ads.</p>
 </main>
 </body></html>
 """
@@ -70,8 +70,8 @@ def jsonld(a):
         '{"@type":"MobileApplication","@id":"%s%s.html#app","name":%s,'
         '"operatingSystem":"iOS 17.0 or later","applicationCategory":%s,'
         '"url":"https://apps.apple.com/app/id%s",'
-        '"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":%s}'
-        % (BASE, a["slug"], _j(a["appname"]), _j(a["category"]), a["appid"], _j(a["desc"])))
+        '"offers":{"@type":"Offer","price":"%s","priceCurrency":"USD"},"description":%s}'
+        % (BASE, a["slug"], _j(a["appname"]), _j(a["category"]), a["appid"], a.get("price", "0"), _j(a["desc"])))
     return ('{"@context":"https://schema.org","@graph":[%s,{"@type":"FAQPage","@id":"%s%s.html#faq","mainEntity":[%s]}]}'
             % (app, BASE, a["slug"], faq))
 
@@ -92,7 +92,7 @@ def build(a, siblings):
     icon = ('<img src="%s" alt="%s app icon" width="92" height="92">' % (a["icon"], a["short"])) if a.get("icon") else ""
     faqhtml = "<h2>Questions</h2>\n<dl>\n" + "\n".join(
         "<dt>%s</dt>\n<dd>%s</dd>" % (html.escape(q), x) for q, x in a["faq"]) + "\n</dl>"
-    more = ('<div class="sd-more"><strong>More free things:</strong><br>' +
+    more = ('<div class="sd-more"><strong>More from Sherwood:</strong><br>' +
             "".join('<a href="%s.html">%s</a>' % (s, t) for s, t in siblings) + "</div>")
     page = HEAD.format(
         title=html.escape(a["title"]), desc=html.escape(a["desc"]), base=BASE, slug=a["slug"],
