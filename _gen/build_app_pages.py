@@ -17,7 +17,7 @@ HEAD = """<!doctype html>
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{base}{slug}.html">
-<meta property="og:type" content="website">
+{banner}<meta property="og:type" content="website">
 <meta property="og:url" content="{base}{slug}.html">
 <meta property="og:title" content="{ogtitle}">
 <meta property="og:description" content="{desc}">
@@ -98,6 +98,7 @@ def build(a, siblings):
         title=html.escape(a["title"]), desc=html.escape(a["desc"]), base=BASE, slug=a["slug"],
         ogtitle=html.escape(a["ogtitle"]), jsonld=jsonld(a), icon=icon,
         h1=html.escape(a["h1"]), kicker=html.escape(a["kicker"]), lede=a["lede"],
+        banner=('<meta name="apple-itunes-app" content="app-id=%s">\n' % a["appid"]) if a.get("live", True) else "",
         cta=cta, body=a["body"] + "\n" + faqhtml, more=more)
     (ROOT / (a["slug"] + ".html")).write_text(page, encoding="utf-8")
     return words(page)

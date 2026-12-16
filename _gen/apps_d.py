@@ -1,15 +1,15 @@
 APPS = [
 {
  "slug":"quarterly-tax","appid":"6836936568","short":"Quarterly Tax","appname":"Quarterly Tax: 1099 Set Aside",
- "category":"FinanceApplication","live":False,"icon":None,
+ "category":"FinanceApplication","live":True,"icon":"https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/18/36/5018361f-2427-89b5-9ea1-47034982e604/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
  "title":"Quarterly Tax — how much of that 1099 payment to set aside | Sherwood",
  "ogtitle":"Quarterly Tax: 1099 Set Aside",
  "desc":"A free on-device estimator for self-employed quarterly taxes: self-employment tax, the QBI deduction, safe harbour and the four due dates. No account, no bank connection, no subscription.",
  "h1":"Quarterly Tax: how much to set aside",
- "kicker":"Coming soon · free · on-device · no bank connection · iPhone",
+ "kicker":"On-device · no bank connection · iPhone",
  "lede":"The question every freelancer asks after their first good invoice is how much of it is actually theirs. Get it wrong low and April is a disaster; get it wrong high and you have lent the government money all year. Quarterly Tax answers it on your phone, without linking a bank account or paying a subscription for arithmetic.",
  "faq":[
-  ("When is it out?","It is with Apple for review now. This page goes live with the app."),
+  ("Is it out?","Yes. It has been on the App Store for iPhone since December 2, 2026."),
   ("Will it connect to my bank?","No. There is nothing to connect and nothing to sign into. You type the numbers; the estimate happens on your device and goes nowhere."),
   ("What will it cost?","Free. No subscription, no in-app purchase."),
   ("Is this tax advice?","No. It is an estimator built from published IRS figures, to help you set money aside and see where you stand. For anything consequential, talk to a CPA or an enrolled agent."),
