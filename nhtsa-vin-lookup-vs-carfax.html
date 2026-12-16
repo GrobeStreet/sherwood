@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NHTSA VIN lookup vs Carfax: what each one actually answers | Sherwood</title>
+<meta name="description" content="The free NHTSA VIN lookup and a Carfax report answer different questions. What each covers, the cheap federal report in between, and the real prices.">
+<link rel="canonical" href="https://sherwoodfree.com/nhtsa-vin-lookup-vs-carfax.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sherwood">
+<meta property="og:url" content="https://sherwoodfree.com/nhtsa-vin-lookup-vs-carfax.html">
+<meta property="og:title" content="NHTSA VIN lookup vs Carfax">
+<meta property="og:description" content="The free NHTSA VIN lookup and a Carfax report answer different questions. What each covers, the cheap federal report in between, and the real prices.">
+<meta property="og:image" content="https://sherwoodfree.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NHTSA VIN lookup vs Carfax">
+<meta name="twitter:description" content="What the free NHTSA VIN lookup covers, what a Carfax report adds, and the cheaper federal report in between.">
+<meta name="twitter:image" content="https://sherwoodfree.com/assets/og.png">
+<link rel="stylesheet" href="assets/sherwood.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='14' cy='18' r='11' fill='none' stroke='%232f7047' stroke-width='2.4'/%3E%3Cpath d='M14 18 L29 3' stroke='%23c68a2c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+.art{max-width:880px;margin:auto;padding:52px 22px}
+.art h1{margin:0 0 8px;line-height:1.12;font-size:clamp(1.9rem,4.4vw,2.7rem)}
+.art .kicker{color:var(--ink-soft);margin:0 0 4px;font-size:.95rem}
+.art p{line-height:1.78;margin:0 0 15px;max-width:72ch}
+.art .lede{font-size:1.13rem}
+.art h2{margin:44px 0 10px}
+.art h3{margin:28px 0 6px;font-size:1.06rem}
+.art ul{line-height:1.78;max-width:72ch;padding-left:1.25rem}
+.art li{margin:0 0 9px}
+.art-note{border-left:4px solid var(--gold);padding:18px 22px;background:var(--paper);border-radius:0 14px 14px 0;margin:30px 0}
+.art-note h3{margin-top:0}
+.art-note p:last-child{margin-bottom:0}
+.art-cta{display:inline-block;margin:8px 0 0;padding:13px 22px;border-radius:12px;background:var(--lincoln,#1f4532);color:#fff;font-weight:700;text-decoration:none}
+.art-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:26px 0}
+.art-card{padding:22px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+.art-card h3{margin:0 0 6px}
+.art-card p{margin:0}
+.art dl{margin:0;max-width:72ch}
+.art dt{font-weight:700;margin:22px 0 4px}
+.art dd{margin:0;line-height:1.75}
+@media (max-width:640px){.art{padding:34px 16px}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://sherwoodfree.com/nhtsa-vin-lookup-vs-carfax.html#article", "headline": "NHTSA VIN lookup vs Carfax", "description": "The free NHTSA VIN lookup and a Carfax report answer different questions. What each covers, the cheap federal report in between, and the real prices.", "mainEntityOfPage": "https://sherwoodfree.com/nhtsa-vin-lookup-vs-carfax.html", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "image": "https://sherwoodfree.com/assets/og.png", "author": {"@type": "Organization", "name": "Sherwood", "url": "https://sherwoodfree.com/"}, "publisher": {"@type": "Organization", "name": "Sherwood", "url": "https://sherwoodfree.com/"}}, {"@type": "FAQPage", "@id": "https://sherwoodfree.com/nhtsa-vin-lookup-vs-carfax.html#faq", "mainEntity": [{"@type": "Question", "name": "Is the NHTSA VIN lookup the same thing as a Carfax report?", "acceptedAnswer": {"@type": "Answer", "text": "No, and they are not competing products. NHTSA's free databases describe the vehicle as it was built and as its model has behaved: the decoded build record, crash-test ratings, owner complaints and recall campaigns. A Carfax report describes what has happened to that particular car since — reported accidents, service visits, title and ownership events. The free lookup answers \"what is this car\"; the paid report answers \"what has been done to it\"."}}, {"@type": "Question", "name": "What does the free NHTSA VIN lookup actually return?", "acceptedAnswer": {"@type": "Answer", "text": "A decode of the 17-character VIN from NHTSA's vPIC database, which holds up to 154 fields. On a 2003 Honda Accord checked on 7 December 2026 it returned 45 populated fields, including make, model, year, assembly plant city, engine cylinders and displacement, body class, door count, transmission style, front airbag locations and the GVWR class. Alongside that: recall campaigns, owner complaints and NCAP crash-test ratings, all three looked up by make, model and model year rather than by VIN."}}, {"@type": "Question", "name": "Does NHTSA show recalls for my exact VIN?", "acceptedAnswer": {"@type": "Answer", "text": "NHTSA has a VIN-level recall check on its own site, and it is free. The API Sherwood's web tool reads returns recalls at the model level, by make, model and model year — a 2003 Honda Accord came back with 24 campaigns on 7 December 2026 — so the tool labels them that way and hands you a link straight to NHTSA's own per-VIN check for the list tied to your car. Model-level is the right place to start; per-VIN is the answer."}}, {"@type": "Question", "name": "What can NHTSA's free data not tell me?", "acceptedAnswer": {"@type": "Answer", "text": "Whether the car has been in a reported accident, what service it has had, what its title says now, whether an odometer reading looks wrong, and whether it has been declared a total loss or branded salvage or flood. None of that is in the NHTSA databases the free lookup reads. Some of it is in the federal NMVTIS title system, which approved providers sell cheaply; the assembled accident and service picture is what Carfax and AutoCheck license from insurers, body shops and dealers."}}, {"@type": "Question", "name": "Is there a government vehicle history report?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. NMVTIS, run by the U.S. Department of Justice, covers five indicators: current state of title and last title date, brand history such as junk, salvage and flood, odometer reading, total loss history and salvage history. DOJ describes it as the only publicly available system in the United States to which all insurance carriers, auto recyclers, junk yards and salvage yards are required under federal law to report. Reports come from approved private providers, not from DOJ directly."}}, {"@type": "Question", "name": "How much does each one cost?", "acceptedAnswer": {"@type": "Answer", "text": "NHTSA's lookups are free and need no account. For NMVTIS, two DOJ-approved providers' own pages on 7 December 2026: TitleCheck.us, run by Auto Data Direct, listed $9.98 a report, and VinAudit listed $9.99 for one, $19.99 for five and $29.99 for ten. For the commercial reports, prices last read on the sellers' own pages on 30 November 2026: Carfax $49.99 for a single report or $119.99 for four, AutoCheck $29.99 for one or $59.99 for five. Carfax's report price was not on its page when we looked again on 7 December 2026, so the November figure is the one we can stand behind, with its date."}}, {"@type": "Question", "name": "Can I get an NMVTIS report from Carfax?", "acceptedAnswer": {"@type": "Answer", "text": "Not as a consumer. DOJ's approved-provider list states that consumers cannot receive NMVTIS Vehicle History Reports from Carfax, DMVDesk or Experian, and lists Carfax as offering NMVTIS data to commercial customers in California only. That is a statement about who may buy the NMVTIS product from whom. It does not mean a Carfax report shows no title or salvage information — Carfax has its own sources for that."}}, {"@type": "Question", "name": "So which one should I buy before a used car?", "acceptedAnswer": {"@type": "Answer", "text": "DOJ's own advice is not to choose: it recommends an independent vehicle inspection, an NMVTIS report, and other available resources. A reasonable order is the free NHTSA lookup first, because it costs nothing and tells you what the car is and what its model is recalled for; then a cheap NMVTIS report for title, brand, odometer and total-loss indicators; then a commercial report if the accident and service history is the thing you are worried about; and a mechanic in every case. The free lookup is the start of the job, not a substitute for the rest of it."}}]}]}
+</script>
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="14" cy="18" r="11" stroke="currentColor" stroke-width="2.2"/><circle cx="14" cy="18" r="5" stroke="currentColor" stroke-width="2.2"/><path d="M14 18 L29 3" stroke="var(--gold)" stroke-width="2.6" stroke-linecap="round"/><path d="M29 3 L22.5 4 M29 3 L28 9.5" stroke="var(--gold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sherwood</a>
+  <nav class="nav">
+    <a href="index.html#apps">Free apps</a>
+    <a href="vehicles.html">VIN check</a>
+    <a href="boats.html">Boat HIN</a>
+  </nav>
+</div></header>
+<main class="art">
+<p class="kicker">Written 7 December 2026 &middot; NMVTIS provider prices checked 7 December 2026 &middot; commercial report prices checked 30 November 2026</p>
+<h1>NHTSA VIN lookup vs Carfax</h1>
+
+<p class="lede">These two get compared as if they were rival products at different prices, with the free one assumed to be the cheap version of the paid one. They are not the same product at all. The free NHTSA lookup tells you what the car <em>is</em>. A Carfax report tells you what has <em>happened</em> to it. They answer different questions, and a free VIN check will look like a letdown to anyone who arrived wanting the second one.</p>
+
+<p>There is also a third thing sitting between the two: a federal report, sold by approved private providers for under ten dollars, that covers the title and salvage side with a reporting mandate behind it. Knowing it exists changes what you need to pay for.</p>
+
+<p><a class="art-cta" href="vehicles.html">Run the free NHTSA VIN lookup</a></p>
+
+<h2>What the free NHTSA lookup returns</h2>
+
+<p>NHTSA runs several free public databases with no key, no account and no charge. <a href="vehicles.html">Sherwood's VIN check</a> reads four of them onto one page, and it is worth being exact about what each one is keyed on, because that is where the free side of this comparison is usually oversold.</p>
+
+<h3>The build record, decoded from the VIN itself</h3>
+<p>The vPIC database decodes a 17-character VIN into a structured build record. The field list runs to 154 entries. How many come back populated depends entirely on what the manufacturer filed, and that varies enormously by age. We decoded a 2003 Honda Accord on 7 December 2026 and got 45 populated fields: make, model and model year, the assembly plant city, engine cylinders and displacement, body class, door count, transmission style, front airbag locations, and the GVWR weight class. Several driver-assistance and braking fields came back empty on that car, because the data was not being collected for a 2003 model year. On a recent vehicle the same decode comes back far fuller.</p>
+<p>This part is genuinely per-VIN. The characters themselves carry the information, so no reporting company has to be paid for it.</p>
+
+<h3>Recalls, complaints and crash ratings &mdash; keyed on the model</h3>
+<p>The other three sources are keyed on make, model and model year, not on the VIN. That distinction matters enough that the tool labels it on the page. The recalls API returned 24 campaigns for a 2003 Honda Accord on 7 December 2026, each with its NHTSA campaign number, the affected component, and the urgency flags NHTSA attaches &mdash; including the park-outside and do-not-drive warnings that are worth acting on the same day you read them. The complaints API returns what owners of that model have filed. The crash-test lookup returns NCAP star ratings for the variants of that model year that were tested; for the 2003 Accord it returned four body and equipment variants.</p>
+<p>Model-level is the right place to start and the wrong place to stop. A campaign listed against your model may or may not include your individual car, and the way to settle it is a VIN-level check. NHTSA runs one on its own site, free, and the result page hands you a direct link to it rather than guessing on NHTSA's behalf.</p>
+
+<div class="art-note">
+<h3>Three honest limits on the free side</h3>
+<p>The decode reflects what the manufacturer reported, so an older vehicle returns a thinner record than a new one and that is not a fault in the lookup. Recalls, complaints and ratings describe the model, not your particular car. And the lookup does not run a theft check: the National Insurance Crime Bureau's free VINCheck does that, and running it yourself on any private sale is worth the few minutes.</p>
+<p>Scope read from NICB's own pages on 2 December 2026: VINCheck is free, needs no account or payment, is capped at five searches per IP address in 24 hours, and covers vehicles reported stolen-and-unrecovered or reported as salvage by cooperating NICB member insurers. NICB says many other stolen, total-loss and salvage vehicles are absent and that it has not independently verified the records. The FTC's used-car tips, reproduced on DOJ's NMVTIS site, point buyers at that free database too. We tried to re-read nicb.org on 7 December 2026 and the site refused our automated request, so those figures carry the date on which they were actually read rather than a fresher one we cannot stand behind.</p>
+</div>
+
+<h2>What a Carfax report adds</h2>
+
+<p>What Carfax and AutoCheck sell is assembly. They license records from insurance companies, body shops, service departments, auctions, state title agencies and fleet operators, and stitch them into one timeline for one VIN. The parts worth paying for are the ones the public databases do not hold at all: a reported collision with the damage estimate attached, a run of service visits that shows whether the car was looked after, and a gap in that run that shows the opposite. The ownership and title side is held publicly, by state agencies and in the federal system described below, but it is not handed to you assembled into one timeline.</p>
+
+<p>Prices, read on the sellers' own pages on 30 November 2026: a single Carfax report $49.99, or $119.99 for four, which works out at a little under $30.00 each. AutoCheck $29.99 for one, or $59.99 for five, which works out at a little under $12.00 each. We tried again on 7 December 2026 and Carfax's report page carried testimonials and a vehicle valuation tool but no report price, while AutoCheck's site served a page that needs JavaScript to render. So the November figures are the ones with a reading behind them, and they carry their date for that reason. Check the price before you buy; this is not a market where numbers hold still.</p>
+
+<p>One thing worth knowing about these reports before you treat an absence as an all-clear. Carfax's own disclaimer says as much: a report shows the records that were reported to it. A collision settled privately between two drivers, with no insurance claim and no body shop invoice, leaves nothing for a report to pick up. A clean report is good news about the records. It is not a certificate.</p>
+
+<h2>The federal report in between, and what it covers</h2>
+
+<p>Between a free decode and a fifty-dollar commercial report sits NMVTIS, the National Motor Vehicle Title Information System, run by the U.S. Department of Justice. We read DOJ's own description of it again on 7 December 2026, and this is the part of the comparison a buyer can act on most cheaply.</p>
+
+<p>DOJ states that an NMVTIS report is intended to provide data on five key indicators associated with preventing auto fraud and theft:</p>
+
+<ul>
+<li>Current state of title, and the last title date</li>
+<li>Brand history &mdash; the descriptive labels state titling agencies apply, such as junk, salvage and flood, kept as a history of brands that have been applied by any state</li>
+<li>Odometer reading</li>
+<li>Total loss history</li>
+<li>Salvage history</li>
+</ul>
+
+<p>DOJ is direct about the scale and the limits in the same breath. It calls the report intentionally concise and generally shorter than other vehicle history reports, and says plainly that a clean NMVTIS report is a good thing. It also describes NMVTIS as the only publicly available system in the United States to which all insurance carriers, auto recyclers, junk yards and salvage yards are required, under federal law, to report on a regular basis. That reporting mandate is the thing a commercially licensed database does not have.</p>
+
+<p>DOJ does not sell the reports. Approved private providers do, and the <a href="https://vehiclehistory.bja.ojp.gov/nmvtis_vehiclehistory" rel="noopener">approved-provider list is published on DOJ’s own site</a>. Two of those providers' prices, read on their own pages on 7 December 2026: TitleCheck.us, operated by Auto Data Direct, listed $9.98 a report and stated no sign-up or subscription; VinAudit listed $9.99 for one report, $19.99 for five and $29.99 for ten.</p>
+
+<div class="art-note">
+<h3>A number on the government page that no longer matches the market</h3>
+<p>DOJ's used-car buying tips page, summarising FTC guidance, tells readers to &ldquo;expect to pay up to $4 per report&rdquo; for NMVTIS. We read that on 7 December 2026, and on the same day the cheapest approved provider price we could actually read was $9.98. We are not going to resolve that gap for you, because we cannot: we do not know when the government page was last revised, and we have not surveyed every approved provider. What we can tell you is which figure you will meet at a checkout. If you find an approved provider at $4, that is a better price than either of the ones above.</p>
+</div>
+
+<h2>Where Carfax sits in the NMVTIS picture, precisely</h2>
+
+<p>This is the detail that is easiest to get wrong, so here it is as DOJ writes it. The approved-provider list states that consumers cannot receive NMVTIS Vehicle History Reports from Carfax, DMVDesk or Experian, and lists Carfax under commercial customers only, for California only.</p>
+
+<p>Read what that sentence says and resist the thing it sounds like. It is a statement about who is approved to sell the NMVTIS product to whom. It is <em>not</em> a statement that a Carfax report lacks title or salvage information, and we are not making that claim. Carfax licenses title and brand data from its own sources and reports it in its own product. The useful conclusion is narrower and more practical: if what you want is the federal title, brand, odometer and total-loss record, you buy that from one of the approved providers, and a commercial report is a different purchase with a different scope rather than a more expensive version of the same one.</p>
+
+<h2>Side by side</h2>
+
+<div class="art-grid">
+<div class="art-card">
+<h3>Free NHTSA lookup</h3>
+<p>Build record decoded from the VIN; recall campaigns, owner complaints and crash-test ratings at model level; a link to NHTSA's own VIN-level recall check. No account and no charge. Nothing about accidents, title, odometer or service.</p>
+</div>
+<div class="art-card">
+<h3>NMVTIS report &mdash; $9.98 to $9.99 at the two providers we read</h3>
+<p>Current title and last title date, brand history including junk, salvage and flood, odometer reading, total loss history, salvage history. Federal reporting mandate on insurers, recyclers and salvage yards. Deliberately short. No accident narrative, no service records.</p>
+</div>
+<div class="art-card">
+<h3>Carfax or AutoCheck &mdash; $29.99 to $49.99 for one, as of 30 November 2026</h3>
+<p>Reported accidents with damage detail, service and maintenance visits, ownership and registration history, plus title and brand data from their own sources. The broadest assembled history a private buyer can buy, and limited to what was reported to them.</p>
+</div>
+</div>
+
+<h2>How to actually use all three</h2>
+
+<p>DOJ's own recommendation is worth following, because it does not ask you to pick a winner: obtain an independent vehicle inspection, get an NMVTIS report, and consult other available vehicle information resources. That is three things, and a report is one of them rather than all of them.</p>
+
+<p>In practice, on a private used-car purchase:</p>
+
+<ul>
+<li><strong>Start free, because it costs nothing and narrows the field.</strong> Decode the VIN, confirm the car is what the advert says it is, and read the recall campaigns for the model. If a campaign looks serious, follow the link to NHTSA's VIN-level check and find out whether this car is included and whether the work was done. Run NICB's free VINCheck while you are at it.</li>
+<li><strong>Then buy the cheap federal report</strong> if the car is worth more than the price of a report. A branded title, a declared total loss or an odometer that does not line up is the kind of finding that ends a purchase, and under ten dollars is a low price for ending one before the deposit.</li>
+<li><strong>Buy the commercial report</strong> when the accident and service history is specifically what you are worried about, or when the seller's account of the car has a gap in it. A dealer listing may already have one attached, paid for by the dealer; read it on the history company's own site through the listing's link, or ask for it to be pulled up in front of you, rather than accepting a loose file.</li>
+<li><strong>Pay the mechanic regardless.</strong> No report of any price inspects brake lines or listens to a timing chain, and DOJ puts the inspection first for a reason.</li>
+</ul>
+
+<h2>If what you are buying floats</h2>
+
+<p>The shape is the same and the free side is thinner. A hull identification number decodes free to the builder code, model year and serial number, which is what <a href="boats.html">Sherwood's boat HIN check</a> does, and the Coast Guard's PSIX vessel search accepts a hull number and is free. Marine accident and title history is sold commercially, the same way car history is.</p>
+
+<h2>Common questions</h2>
+
+<dl>
+<dt>Is the NHTSA VIN lookup free, really?</dt>
+<dd>Yes. The vPIC decoder and the recalls, complaints and crash-rating APIs are public federal databases with no key and no charge, which is why a tool reading them has no reason to ask you for an email address or a card. <a href="actually-free-vin-check.html">What an actually free VIN check can and cannot show</a> goes through how to spot the sites that ask anyway.</dd>
+
+<dt>Why does my car return so little?</dt>
+<dd>The decode returns what the manufacturer filed with NHTSA, and older model years were filed thinner. Coverage improves markedly on vehicles from roughly 2010 onward. A sparse record is a limit of what was reported, not a sign that something is wrong with the car.</dd>
+
+<dt>Is one Carfax report worth $49.99?</dt>
+<dd>It depends on what you have already ruled out and what the car costs. Spending $49.99 on a car you are about to pay thousands for is a reasonable ratio; spending it before you have run the free lookup and the sub-ten-dollar federal report is paying for the expensive answer to a question the cheap ones may have already answered.</dd>
+
+<dt>Does Sherwood take a commission on any of this?</dt>
+<dd>No. There are no affiliate links anywhere on this site and we do not link to report sellers. Providers are named in the text so you can find them yourself, and the one outbound link on this page goes to the Department of Justice. Where a check is worth paying for we say so and leave you to go and buy it.</dd>
+
+<dt>Does Sherwood store the VIN I type?</dt>
+<dd>No. The lookup runs in your browser and goes straight to NHTSA. To be exact rather than absolute: Sherwood counts page views on its own server, and that request carries the page path and, if you arrived from another site, that site's name &mdash; deliberately not the query string the VIN sits in. No cookies, nothing stored that identifies you, no third party. The <a href="about.html">about page</a> explains why the site is built this way.</dd>
+
+<dt>Is there an app version?</dt>
+<dd><a href="vin-it.html">VIN It</a> is the same vehicle lookup as a free iPhone app, and the rest of the <a href="index.html#apps">free apps and tools</a> are on the Sherwood index.</dd>
+</dl>
+
+<p style="margin-top:34px;color:var(--ink-soft)">Sherwood is not affiliated with NHTSA, the U.S. Department of Justice, the National Insurance Crime Bureau, Carfax, AutoCheck, Auto Data Direct, VinAudit or any vehicle manufacturer. Prices are the sellers' own list prices on the dates stated and change without notice. Part of <a href="index.html">Sherwood</a> &mdash; records they charge for, free. No ads, no accounts, no affiliate links anywhere on this site.</p>
+</main>
+</body></html>
